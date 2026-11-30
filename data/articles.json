@@ -44,36 +44,6 @@
   "title": "NASA’s Perseverance Mars rover breaks historic record after traveling 28 miles",
   "title_is": "Perseverance setti akstursmet á Mars"
  },
- "0de00bcc7191160a": {
-  "category": "visindi",
-  "excerpt": "Scientists have recreated a primordial state of matter from the dawn of the universe by colliding oxygen nuclei at nearly the speed of light. The surprising results show that this exotic substance can form in smaller, lower-energy collisions than previously demonstrated, challenging the known boundaries of early-universe physics.",
-  "id": "0de00bcc7191160a",
-  "image": "https://www.sciencedaily.com/images/1920/back-to-back-jets-produced-in-quark-gluon-plasma.webp",
-  "importance": 7,
-  "lang": "en",
-  "link": "https://www.sciencedaily.com/releases/2026/10/261030002935.htm",
-  "published": 1793412578,
-  "score": 8,
-  "source": "ScienceDaily",
-  "summary_is": "Vísindamenn létu súrefniskjarna rekast saman á nærri ljóshraða og endursköpuðu þannig efnisástand frá árdögum alheimsins. Niðurstöðurnar benda til að efnið geti myndast í minni og orkuminni árekstrum en áður hafði verið sýnt fram á.",
-  "title": "Scientists smash oxygen nuclei to recreate matter from the Big Bang",
-  "title_is": "Endursköpuðu frumstætt ástand efnis með árekstrum súrefniskjarna"
- },
- "0e2d1919acc28f27": {
-  "category": "laekningar",
-  "excerpt": "A major international study found that a simple blood test could help predict Alzheimer’s-related cognitive decline years before symptoms appear, with the highest-risk individuals facing a 38% chance of impairment within five years and an estimated 78% chance within 10 years. Scientists believe the discovery could pave the way for earlier intervention and future treatments designed to prevent Alzheimer’s before memory problems begin.",
-  "id": "0e2d1919acc28f27",
-  "image": "https://www.sciencedaily.com/images/1920/alzheimers-disease-blood-test-tube.webp",
-  "importance": 8,
-  "lang": "en",
-  "link": "https://www.sciencedaily.com/releases/2026/10/261029072142.htm",
-  "published": 1793408392,
-  "score": 8,
-  "source": "ScienceDaily",
-  "summary_is": "Stór alþjóðleg rannsókn bendir til að einfalt blóðpróf geti hjálpað til við að spá fyrir um vitræna hnignun tengda Alzheimer áður en einkenni koma fram. Vísindamenn telja að niðurstöðurnar geti rutt brautina fyrir snemmtækari íhlutun og framtíðarmeðferðir.",
-  "title": "A simple blood test could reveal Alzheimer’s risk 10 years before symptoms",
-  "title_is": "Blóðpróf gæti hjálpað til við að spá fyrir um áhættu á Alzheimer"
- },
  "10786214ce48614a": {
   "category": "erlent",
   "excerpt": "In the Indian state of Punjab, Muslims are watching Sikhs and Hindus organize the rebuilding of old mosques destroyed following Partition. Emotional to say the least, the inter-faith community building is being led by many old enough to remember the strife which ripped across the state. A portion of this ancient and proud land was […] The post Rebuilding Mosques Brings Sikhs, Hindus and Muslims Together After Punjab Violence appeared first on Good News Network .",
@@ -1063,21 +1033,6 @@
   "summary_is": "Sacha Dench, sem er þekkt fyrir að fljúga með álftum, fagnar nýjum lögum sem banna sölu blýskotfæra. Hún vekur jafnframt athygli á hættunni af blýi.",
   "title": "Woman who flew with swans warns of lead danger",
   "title_is": "Fagnar nýju banni við sölu blýskotfæra"
- },
- "b86df8c1fde8c553": {
-  "category": "laekningar",
-  "excerpt": "Sjúklingur hefur gengist undir nýstárlega stofnfrumumeðferð við Parkinsonsveiki í Japan. Þetta er fyrsta ígræðslan sem framkvæmd er eftir að meðferðin hlaut skilyrt samþykki þar í landi og sú fyrsta sinnar tegundar í heiminum á þeim grundvelli.",
-  "id": "b86df8c1fde8c553",
-  "image": "https://c.arvakur.is/frimg/1/68/83/1688332A.jpg",
-  "importance": 8,
-  "lang": "is",
-  "link": "https://www.mbl.is/frettir/erlent/2026/10/30/beita_nyrri_medferd_vid_parkinsonsveiki/",
-  "published": 1793402040,
-  "score": 8,
-  "source": "mbl.is",
-  "summary_is": "Sjúklingur í Japan hefur gengist undir nýstárlega stofnfrumumeðferð við Parkinsonsveiki. Þetta er fyrsta ígræðsla sinnar tegundar í heiminum eftir að meðferðin hlaut skilyrt samþykki.",
-  "title": "Beita nýrri meðferð við Parkinsonsveiki",
-  "title_is": "Fyrsta ígræðsla eftir skilyrt samþykki fyrir stofnfrumumeðferð við Parkinsonsveiki"
  },
  "b98dbb049d8aa64e": {
   "category": "innlent",
